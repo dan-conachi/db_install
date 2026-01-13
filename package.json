@@ -21,6 +21,6 @@
   "homepage": "https://github.com/dan-conachi/db_install#readme",
   "dependencies": {
     "commander": "^2.20.0",
-    "js-yaml": "^3.13.1"
+    "js-yaml": "^4.1.1"
   }
 }
